@@ -42,7 +42,13 @@ export default function App() {
         </Route>
 
         {/* Fallback */}
-        <Route path="*" element={<HomePage />} />
+        <Route path="*" element={
+          <main style={{ maxWidth: '42rem', margin: '12vh auto', padding: '0 1.5rem' }}>
+            <h1>הדף לא נמצא</h1>
+            <p>ייתכן שהכתובת שונתה או שהדף כבר אינו זמין.</p>
+            <a href="/">חזרה לדף הבית</a>
+          </main>
+        } />
       </Routes>
     </>
   );
