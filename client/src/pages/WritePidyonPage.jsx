@@ -172,6 +172,9 @@ export default function WritePidyonClient() {
           <div style={{ textAlign: 'center', margin: '8px 0 26px' }}>
             <div style={{ fontSize: 12.5, fontWeight: 600, letterSpacing: '.2em', color: 'var(--oh-gold-deep)', textTransform: 'uppercase' }}>{t('panModeBadge')}</div>
             <h1 style={{ fontFamily: 'var(--oh-serif)', fontWeight: 500, fontSize: 34, color: 'var(--oh-ink)', marginTop: 8 }}>{t('panModeTitle')}</h1>
+            <p style={{ maxWidth: '37rem', margin: '12px auto 0', fontSize: 16, lineHeight: 1.7, color: 'var(--oh-ink-soft)' }}>
+              {t('panFormIntro')}
+            </p>
           </div>
 
           <div style={{

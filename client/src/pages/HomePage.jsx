@@ -125,14 +125,17 @@ export default function HomePage() {
             </div>
             <div className="hp-grid-3" style={{ gap: m ? 28 : 40 }}>
               {[
-                { num: t('card1Num'), title: t('card1Title'), body: t('card1Body') },
-                { num: t('card2Num'), title: t('card2Title'), body: t('card2Body') },
-                { num: t('card3Num'), title: t('card3Title'), body: t('card3Body') },
+                { num: t('card1Num'), title: t('card1Title'), body: t('card1Body'), href: '/mikhtav', link: t('card1Link') },
+                { num: t('card2Num'), title: t('card2Title'), body: t('card2Body'), href: '/maala', link: t('card2Link') },
+                { num: t('card3Num'), title: t('card3Title'), body: t('card3Body'), href: '/ohel', link: t('card3Link') },
               ].map((item) => (
                 <div key={item.num} style={{ background: V.white, borderRadius: 12, padding: m ? '24px 20px' : '32px 28px', border: `1px solid ${V.line}` }}>
                   <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: '.16em', color: V.gold, marginBottom: 14 }}>{item.num}</div>
                   <h3 style={{ fontFamily: V.serif, fontSize: m ? 20 : 23, fontWeight: 700, color: V.ink, marginBottom: 12, lineHeight: 1.3 }}>{item.title}</h3>
                   <p style={{ fontSize: 15, color: V.inkSoft, lineHeight: 1.8 }}>{item.body}</p>
+                  <Link href={item.href} style={{ display: 'inline-block', marginTop: 14, color: V.navy, fontSize: 15, fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: 4 }}>
+                    {item.link}
+                  </Link>
                 </div>
               ))}
             </div>
