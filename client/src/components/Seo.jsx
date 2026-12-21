@@ -11,7 +11,7 @@ const OG_IMAGE = `${SITE_URL}/rebbe.webp`;
 const PAGES = {
   '/': { title: (t) => t('home.metaTitle'), desc: (t) => t('home.metaDesc'), fullTitle: true },
   '/write': { title: (t) => t('write.chooseTitle'), desc: (t) => t('write.chooseDesc') },
-  '/write-pidyon': { title: (t) => t('write.panModeTitle'), desc: (t) => t('write.chooseDesc') },
+  '/write-pidyon': { title: (t) => t('write.panMetaTitle'), desc: (t) => t('write.panMetaDesc') },
   '/mikhtav': { title: (t) => `${t('mikhtav.h1')} ${t('mikhtav.h1Gold')}`, desc: (t) => t('mikhtav.desc') },
   '/pidyon': { title: (t) => `${t('pidyon.h1')} ${t('pidyon.h1Gold')}`, desc: (t) => t('pidyon.desc') },
   '/maala': { title: (t) => `${t('maala.h1')} ${t('maala.h1Gold')}`, desc: (t) => t('maala.desc') },
@@ -48,7 +48,11 @@ export default function Seo() {
 
   useEffect(() => {
     const siteName = t('nav.siteName');
-    const page = PAGES[pathname] || PAGES['/'];
+    const page = PAGES[pathname.replace(/\/$/, '').toLowerCase() || '/'] || {
+      title: () => i18n.language === 'he' ? 'הדף לא נמצא' : 'Page not found',
+      desc: () => '',
+      noindex: true,
+    };
     const rawTitle = page.title(t).trim();
     const title = page.fullTitle ? rawTitle : `${rawTitle} | ${siteName}`;
     const desc = (page.desc(t) || '').trim();

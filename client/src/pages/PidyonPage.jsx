@@ -152,8 +152,8 @@ export default function PidyonClient() {
             <div style={{ position: 'relative', zIndex: 2 }}>
               <h2 style={{ fontFamily: V.serif, fontSize: m ? 28 : 46, fontWeight: 700, color: '#fff', marginBottom: 14 }}>{t('cta_title')}</h2>
               <p style={{ fontSize: m ? 15 : 18, color: V.mist, maxWidth: '28em', margin: '0 auto 34px', lineHeight: 1.8 }}>{t('cta_desc')}</p>
-              <Link href="/write" style={{ background: V.gold, color: V.navy, padding: m ? '13px 30px' : '16px 44px', borderRadius: 10, textDecoration: 'none', fontWeight: 700, fontSize: m ? 15 : 17, display: 'inline-block', boxShadow: '0 4px 20px rgba(201,168,92,.35)' }}>
-                {t('cta_btn')} &nbsp;←
+              <Link href="/write-pidyon" style={{ background: V.gold, color: V.navy, padding: m ? '13px 30px' : '16px 44px', borderRadius: 10, textDecoration: 'none', fontWeight: 700, fontSize: m ? 15 : 17, display: 'inline-block', boxShadow: '0 4px 20px rgba(201,168,92,.35)' }}>
+                {t('cta_btn_dedicated')} &nbsp;←
               </Link>
             </div>
           </div>

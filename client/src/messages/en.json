@@ -30,6 +30,9 @@
     "skipToMain": "Skip to main content"
   },
   "home": {
+    "card1Link": "How to write a letter to the Rebbe",
+    "card2Link": "Why people write to the Rebbe",
+    "card3Link": "What the Ohel is and how your request reaches it",
     "metaTitle": "Writing to the Rebbe | Send a Letter & Pidyon Nefesh to the Ohel Online",
     "metaDesc": "Writing to the Rebbe online — send a letter and Pidyon Nefesh (Pan) to the Lubavitcher Rebbe at the Ohel. A step-by-step guide to the wording.",
     "heroBadge": "A private, personal meeting",
@@ -67,6 +70,9 @@
     "rebbeAlt": "The Lubavitcher Rebbe"
   },
   "write": {
+    "panMetaTitle": "Write a Pidyon Nefesh (Pan) Online to the Rebbe’s Ohel",
+    "panMetaDesc": "Use the dedicated Pidyon Nefesh (Pan) form: enter the Hebrew name and mother’s name, add your request for a blessing, and send it to the Rebbe’s Ohel.",
+    "panFormIntro": "Use this dedicated form for a Pidyon Nefesh (Pan), a request for a blessing in the traditional format. Enter the Hebrew name and mother’s name, add your request in your own words after the formula, and select Send to submit it to the Rebbe’s resting place at the Ohel.",
     "uploadNote": "Prefer to write by hand? At the bottom of the writing page you can upload a photo of your letter — and it will be sent to the Ohel.",
     "chooseTitle": "Send a Letter to the Rebbe Online",
     "chooseBadge": "A moment of closeness",
@@ -270,6 +276,7 @@
     "cta_btn": "Write a Letter"
   },
   "pidyon": {
+    "cta_btn_dedicated": "Write a Pidyon Nefesh using the online form",
     "badge": "A complete, detailed guide",
     "h1": "How to Write a",
     "h1Gold": "Pidyon Nefesh",
